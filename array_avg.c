@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main() {
+    int a[5], i, sum = 0;
+    float avg;
+    for(i = 0; i < 5;i++){
+        printf("Enter the number: ");
+        scanf("%d", &a[i]);
+        
+        sum = sum + a[i];
+    }
+    avg = sum/ 5.0;
+    
+    printf("Average = %2f", avg);
+    return 0;
+}
